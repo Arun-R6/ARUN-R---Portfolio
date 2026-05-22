@@ -12,16 +12,6 @@ export default function ParticlesBackground() {
     let animationFrameId;
     let particlesArray = [];
 
-    // Set dimensions
-    const handleResize = () => {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-      initParticles();
-    };
-
-    window.addEventListener('resize', handleResize);
-    handleResize(); // Initial call
-
     // Track mouse
     const handleMouseMove = (event) => {
       mouseRef.current.x = event.clientX;
@@ -32,9 +22,6 @@ export default function ParticlesBackground() {
       mouseRef.current.x = null;
       mouseRef.current.y = null;
     };
-
-    window.addEventListener('mousemove', handleMouseMove);
-    window.addEventListener('mouseleave', handleMouseLeave);
 
     class Particle {
       constructor(x, y, directionX, directionY, size, color) {
@@ -147,6 +134,21 @@ export default function ParticlesBackground() {
         }
       }
     }
+
+    // Set dimensions & resize handler
+    const handleResize = () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      initParticles();
+    };
+
+    // Bind event listeners
+    window.addEventListener('resize', handleResize);
+    window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('mouseleave', handleMouseLeave);
+
+    // Initial size and particle load
+    handleResize();
 
     function animate() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);

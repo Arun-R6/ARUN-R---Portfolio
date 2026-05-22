@@ -11,14 +11,14 @@ import Outreach from './pages/Outreach';
 import Highlights from './pages/Highlights';
 import Contact from './pages/Contact';
 
-import { Sparkles, Heart } from 'lucide-react';
+import { Code, Heart } from 'lucide-react';
 
 export default function App() {
   return (
     <div className="relative min-h-screen text-gray-100 selection:bg-purple-500/20 selection:text-purple-300">
       {/* Scroll indicator bar */}
       <ScrollProgress />
-
+      
       {/* Interactive canvas neural particle field */}
       <ParticlesBackground />
 
@@ -52,7 +52,7 @@ export default function App() {
             Designed & Compiled with 
             <Heart className="w-3.5 h-3.5 text-red-500 fill-red-500 animate-pulse" /> 
             and
-            <Sparkles className="w-3.5 h-3.5 text-purple-400" />
+            <Code className="w-3.5 h-3.5 text-purple-400" />
             by Arun R © {new Date().getFullYear()}
           </p>
 

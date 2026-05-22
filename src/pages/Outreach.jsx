@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import GlowCard from '../components/GlowCard';
 import AnimatedCounter from '../components/AnimatedCounter';
-import { Compass, Laptop, TreePine, CreditCard, HeartHandshake, Sparkles, Users } from 'lucide-react';
+import { Compass, Laptop, TreePine, CreditCard, HeartHandshake, Users } from 'lucide-react';
 
 const outreachActivities = [
   {
@@ -111,7 +111,7 @@ export default function Outreach() {
               <div className="mt-8 pt-4 border-t border-white/5 flex items-center justify-between">
                 <span className="text-[10px] uppercase font-bold tracking-widest text-gray-500 font-display">Impact Yield</span>
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-white shadow-sm font-mono">
-                  <Sparkles className="w-3.5 h-3.5 text-yellow-400 animate-pulse" />
+                  <HeartHandshake className="w-3.5 h-3.5 text-pink-400 animate-pulse" />
                   <AnimatedCounter value={act.stat} suffix="+" />
                   <span className="text-[9px] text-gray-400 font-sans font-medium lowercase"> {act.statLabel.split(' ').pop()}</span>
                 </span>

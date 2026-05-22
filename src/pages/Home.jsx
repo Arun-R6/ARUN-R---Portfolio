@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useTypingEffect } from '../hooks/useTypingEffect';
-import { Github, Linkedin, Mail, ArrowRight, FileText, Brain, Code2, Database, Sparkles } from 'lucide-react';
+import { Github, Linkedin, Mail, ArrowRight, FileText, Brain, Code2, Database, Binary } from 'lucide-react';
 
 export default function Home() {
   const typedText = useTypingEffect([
@@ -52,17 +52,6 @@ export default function Home() {
           viewport={{ once: true }}
           className="lg:col-span-7 text-left space-y-6"
         >
-          {/* Welcome Badge */}
-          <motion.div 
-            variants={itemVariants}
-            className="inline-flex items-center gap-2 px-4.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/25 shadow-[0_0_15px_rgba(168,85,247,0.1)]"
-          >
-            <Sparkles className="w-4 h-4 text-purple-400 animate-spin-slow" />
-            <span className="text-xs font-semibold tracking-wider text-purple-200 uppercase font-display">
-              Welcome to the Future
-            </span>
-          </motion.div>
-
           {/* Name Header */}
           <motion.h1 
             variants={itemVariants}
@@ -170,7 +159,7 @@ export default function Home() {
 
             {/* 2. Python Icon Orbiting */}
             <div className="absolute orbiting-icon animate-orbit-2">
-              <Sparkles className="w-5 h-5 text-yellow-400" />
+              <Binary className="w-5 h-5 text-yellow-400" />
               <span className="absolute -bottom-6 text-[10px] uppercase font-bold tracking-widest text-yellow-400/70 font-display">PYTHON</span>
             </div>
 

@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import GlowCard from '../components/GlowCard';
-import { Github, ExternalLink, Brain, Sparkles, FolderGit2, BarChart3 } from 'lucide-react';
+import { Github, ExternalLink, Brain, Sprout, FolderGit2, BarChart3 } from 'lucide-react';
 
 const projects = [
   {
@@ -31,7 +31,7 @@ const projects = [
     description: 'A responsive machine learning model engineered to help farmers maximize crop yield. Analyzes vital soil components (Nitrogen, Phosphorous, Potassium, pH level) and ambient weather statistics to suggest ideal crops with precision analytics.',
     tech: ['Python', 'Scikit-Learn', 'Pandas', 'NumPy', 'Flask'],
     glow: 'cyan',
-    icon: <Sparkles className="w-5 h-5 text-neon-cyan" />,
+    icon: <Sprout className="w-5 h-5 text-neon-cyan" />,
     imageBg: 'from-cyan-950/40 via-blue-900/20 to-transparent',
     illustration: (
       <div className="relative w-full h-full flex items-center justify-center font-mono text-[9px] text-cyan-400/60 p-4">

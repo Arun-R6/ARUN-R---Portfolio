@@ -17,6 +17,29 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   </head>
   <body class="bg-[#030014] text-gray-100 overflow-x-hidden antialiased select-none selection:bg-purple-500/30 selection:text-purple-200">
+    <div id="error-display" style="display:none; padding: 20px; background: #7f1d1d; color: #fef2f2; font-family: monospace; font-size: 14px; position: fixed; top: 0; left: 0; right: 0; z-index: 999999; max-height: 50vh; overflow: auto; border-bottom: 3px solid #ef4444; text-align: left;">
+      <h3 style="font-size: 16px; font-weight: bold; margin-bottom: 8px;">⚠️ Runtime JavaScript Error Detected:</h3>
+      <p id="error-message" style="white-space: pre-wrap; margin: 10px 0; background: #450a0a; padding: 12px; border-radius: 8px; border: 1px solid #7f1d1d;"></p>
+      <p style="font-size: 12px; color: #fca5a5; margin-top: 8px;">Please copy this text or take a screenshot so we can fix it instantly!</p>
+    </div>
+    <script>
+      window.addEventListener('error', function(event) {
+        var display = document.getElementById('error-display');
+        var msg = document.getElementById('error-message');
+        if (display && msg) {
+          display.style.display = 'block';
+          msg.textContent = event.error ? (event.error.stack || event.error.toString()) : (event.message + ' at ' + event.filename + ':' + event.lineno + ':' + event.colno);
+        }
+      });
+      window.addEventListener('unhandledrejection', function(event) {
+        var display = document.getElementById('error-display');
+        var msg = document.getElementById('error-message');
+        if (display && msg) {
+          display.style.display = 'block';
+          msg.textContent = 'Unhandled Promise Rejection: ' + (event.reason ? (event.reason.stack || event.reason.toString()) : 'Unknown promise rejection');
+        }
+      });
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

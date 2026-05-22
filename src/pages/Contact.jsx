@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import GlowCard from '../components/GlowCard';
-import { Mail, Phone, MapPin, Send, Github, Linkedin, MessageSquare, CheckCircle, Sparkles } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Github, Linkedin, MessageSquare, CheckCircle, Activity } from 'lucide-react';
 
 export default function Contact() {
   const [formState, setFormState] = useState({ name: '', email: '', message: '' });
@@ -227,7 +227,7 @@ export default function Contact() {
                   <h4 className="font-display font-bold text-sm text-white">Pudukkottai, Tamil Nadu, India</h4>
                 </div>
                 <div className="flex items-center gap-1 text-[9px] font-bold px-2 py-1 bg-neon-cyan/10 border border-neon-cyan/20 rounded-md text-neon-cyan">
-                  <Sparkles className="w-2.5 h-2.5 animate-spin-slow" />
+                  <Activity className="w-2.5 h-2.5 animate-pulse" />
                   ONLINE
                 </div>
               </div>

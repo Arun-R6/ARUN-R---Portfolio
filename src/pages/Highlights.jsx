@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import GlowCard from '../components/GlowCard';
-import { Trophy, Award, Zap, Boxes, Rocket, Search, Shield, Users, Sparkles, Star } from 'lucide-react';
+import { Trophy, Award, Zap, Boxes, Rocket, Search, Shield, Users, Star } from 'lucide-react';
 
 const achievements = [
   {
@@ -153,7 +153,7 @@ export default function Highlights() {
                     ? 'border-yellow-500/30 text-yellow-300 shadow-[0_0_10px_rgba(251,191,36,0.1)]'
                     : 'border-purple-500/20 text-purple-300'
                 }`}>
-                  <Sparkles className="w-3 h-3 text-yellow-400" />
+                  <Star className="w-3 h-3 text-yellow-400 fill-yellow-400" />
                   {item.badge}
                 </span>
               </div>

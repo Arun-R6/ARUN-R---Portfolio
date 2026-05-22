@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion';
 import GlowCard from '../components/GlowCard';
 import AnimatedCounter from '../components/AnimatedCounter';
-import { Award, Brain, Code, Database, Sparkles, GraduationCap } from 'lucide-react';
+import { Award, Brain, Code, Database, Flame, GraduationCap } from 'lucide-react';
 
 const stats = [
   { value: '50', suffix: '+', label: 'Global Certifications', icon: <Award className="w-5 h-5 text-neon-purple" /> },
   { value: '5', suffix: '+', label: 'Intelligent Projects', icon: <Code className="w-5 h-5 text-neon-cyan" /> },
-  { value: '100', suffix: '%', label: 'Commitment & Passion', icon: <Sparkles className="w-5 h-5 text-yellow-500" /> },
+  { value: '100', suffix: '%', label: 'Commitment & Passion', icon: <Flame className="w-5 h-5 text-yellow-500" /> },
   { value: '2028', suffix: '', label: 'Graduation Target', icon: <GraduationCap className="w-5 h-5 text-neon-emerald" /> },
 ];
 
